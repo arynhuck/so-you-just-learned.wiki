@@ -11,3 +11,7 @@ So what are we doing? We LGBTQA+ folk will define various common definitions to 
 3. Interactions (how to not be a creep)
 
 Obviously this will all be fluid (ha, a joke), and we will continue to work with this as we go. Brainstorming of topics is also gonna be great help!
+
+# Why not just link articles like the other ones?
+
+The LGBTQA+ community uses a lot of language that needs to be taught first to better understand the community. The things most often asked about are labels and words, so why not just make a resource for reference?
